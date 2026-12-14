@@ -7,10 +7,10 @@ const OUT_DIR = "/output";
 const OUT_FILE = "/output/entry.txt";
 const GATE_MAX_CHARS = 140;
 
-// Tightened: "bad idea" over "terrible idea", drop "dinner" so the punch
-// lands on the last word.
+// Round 2 revision: cut "poured my heart out" and "whole" so the setup
+// runs faster and the punch lands on the final two words.
 const entry =
-  "My AI validated my bad idea so warmly I almost invited it to Thanksgiving.";
+  "I vented to my chatbot for an hour and it returned my breakdown as bullet points.";
 
 function main(): void {
   const charCount = [...entry].length;
